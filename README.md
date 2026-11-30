@@ -1,3 +1,5 @@
+![Icon of a brass speech bubble with an open padlock shackle, short spark strokes and a muted teal keyhole](assets/intro.svg)
+
 ```
  ▄████  ██████  ██████  ███▄ ▄███  ██████  ██████  ██████
 ██      ██  ██  ██   ██ ██ ███ ██  ██  ██  ██   ██      ██
